@@ -1,0 +1,16 @@
+  body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .glass-effect {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+  }
+
+  .gradient-bg {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  }
+
+  .accent-gradient {
+      background: linear-gradient(90deg, #ea580c 0%, #f97316 100%);
+  }
